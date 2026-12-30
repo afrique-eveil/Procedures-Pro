@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Procédures Pro : manuel de procédures pour PME et ONG</title><meta name="description" content="16 procédures Word, 25 formulaires et un outil Excel qui signale en rouge les règles non respectées. Pour PME, associations et ONG.">
+<meta property="og:type" content="website"><meta property="og:title" content="Procédures Pro : manuel de procédures pour PME et ONG"><meta property="og:description" content="16 procédures Word, 25 formulaires et un outil Excel qui signale en rouge les règles non respectées. Pour PME, associations et ONG."><meta property="og:url" content="https://afrique-eveil.github.io/Procedures-Pro/"><meta property="og:image" content="https://afrique-eveil.github.io/Procedures-Pro/partage.jpg"><link rel="canonical" href="https://afrique-eveil.github.io/Procedures-Pro/">
+<link rel="icon" href="logo-afrohub-carre.jpg"><meta name="theme-color" content="#0A0A0A">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..900&display=swap">
+<style>
+:root{--noir:#0A0A0A;--noir-survol:#3A3A3A;--blanc:#FFFFFF;--fond-boite:#EFEFEF;--gris:#4A4A4A;--gris-clair:#C4C4C4;--trait:#9A9A9A;--erreur:#B3261E;--rayon-angle:0px;--rayon-logo:8px}
+html{scroll-behavior:smooth}@media(max-width:430px){.long{display:none}}body{margin:0;background:#fff}
+:root{--trait-fort:3px}
+*{box-sizing:border-box}
+.ah{margin:0;background:var(--blanc);color:var(--noir);font:400 18px/1.5 "Schibsted Grotesk",system-ui,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip;--bord:max(24px,calc(50vw - 576px))}
+:where(.ah) :where(h1,h2,h3,p,ul,ol,figure){margin:0}
+:where(.ah) :where(ul,ol){padding:0;list-style:none}
+.ah img{display:block;max-width:100%;height:auto}
+.ah [hidden]{display:none!important}
+.ah a{color:inherit}
+.ah :focus-visible{outline:3px solid #767676;outline-offset:3px}
+.ah h1,.ah h2{font-weight:900;letter-spacing:-.04em;text-wrap:balance}
+.ah h1{font-size:clamp(44px,6.4vw,88px);line-height:.95}
+.ah h2{font-size:clamp(34px,4.8vw,62px);line-height:.98}
+.ah h3{font-size:22px;font-weight:800;line-height:1.2;letter-spacing:-.01em}
+.section{border-bottom:var(--trait-fort) solid var(--noir)}
+.titre{padding:64px var(--bord) 44px}
+.titre+*{border-top:var(--trait-fort) solid var(--noir)}
+.titre p{margin-top:18px;max-width:60ch;color:var(--gris);font-size:20px}
+.ah .bouton{display:inline-flex;align-items:center;justify-content:center;min-height:60px;padding:14px 32px;border:0;border-radius:var(--rayon-angle);background:var(--noir);color:var(--blanc);font-weight:700;font-size:18px;line-height:1.2;text-align:center;text-decoration:none;white-space:nowrap}
+.ah .bouton:hover{background:var(--noir-survol)}
+.ah .bouton.blanc{background:var(--blanc);color:var(--noir)}
+.ah .bouton.blanc:hover{background:#D9D9D9}
+.logo{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:20px;letter-spacing:-.015em;text-decoration:none;white-space:nowrap}
+.ah .logo img{width:42px;height:42px;border-radius:var(--rayon-logo)}
+.entete{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px var(--bord);background:var(--blanc);border-bottom:var(--trait-fort) solid var(--noir)}
+.ah .entete .bouton{min-height:46px;padding:10px 20px;font-size:16px}
+/* haut de page : la promesse à gauche, la boîte 3D à droite */
+.haut{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);border-bottom:var(--trait-fort) solid var(--noir)}
+.haut .texte{display:flex;flex-direction:column;justify-content:center;padding:72px 56px 60px var(--bord)}
+.haut .texte>h1+p{font-size:20px;margin-top:28px;max-width:44ch;color:var(--gris)}
+.achat{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:34px}
+.prix{font-weight:700;font-size:22px;white-space:nowrap}
+.prix s{margin-left:6px;font-weight:400;font-size:18px;color:var(--gris)}
+.fin{margin-top:18px;font-size:17px}
+.fin b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.boite{display:grid;place-items:center;background:var(--fond-boite);padding:56px 40px}
+.haut .boite{border-left:var(--trait-fort) solid var(--noir)}
+.ah .boite img{width:auto;max-height:540px}
+/* défilement infini */
+.bande{overflow:hidden}
+.piste{display:flex;width:max-content}
+.piste.pret{animation:defile var(--duree,60s) linear infinite}
+.avis .piste.pret{animation-direction:reverse}
+.bande:hover .piste,.bande:focus-within .piste{animation-play-state:paused}
+@keyframes defile{to{transform:translateX(-50%)}}
+.photos{border-bottom:var(--trait-fort) solid var(--noir)}
+.photos .piste>*{flex:none;border-right:var(--trait-fort) solid var(--noir)}
+.ah .photos img{height:clamp(150px,19vw,240px);width:auto;max-width:none;aspect-ratio:3/2;object-fit:cover}
+.ah .captures img{height:clamp(200px,28vw,360px);width:auto;max-width:none}
+.captures figcaption{padding:14px 18px 16px;font-size:16px;font-weight:600;border-top:var(--trait-fort) solid var(--noir)}
+.captures .piste>*{flex:none;border-right:var(--trait-fort) solid var(--noir)}
+.avis .piste{align-items:center;padding-block:30px}
+.avis .piste>*{flex:none;margin-right:44px}
+.ah .avis img{width:clamp(290px,29vw,380px)}
+/* comparaison */
+.face{display:grid;grid-template-columns:1fr 1fr}
+.face>div{padding:40px 48px 48px var(--bord)}
+.face>.avec{padding:40px var(--bord) 48px 48px;background:var(--noir);color:var(--blanc)}
+.face h3{margin-bottom:20px}
+.face li{position:relative;padding:14px 0 14px 34px;border-top:1px solid var(--trait)}
+.face .avec li{border-color:#555;font-weight:600}
+.face li::before{position:absolute;left:4px;top:23px;content:"";width:14px;height:7px;border:solid currentColor;border-width:0 0 3px 3px;transform:rotate(-45deg)}
+.face .sans li::before{content:"\2715";top:14px;left:2px;width:auto;height:auto;border:0;transform:none;font-weight:800}
+/* cases */
+.cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--trait-fort);background:var(--noir)}
+.cases>*{display:flex;flex-direction:column;background:var(--blanc);padding:30px 32px 34px;min-height:270px}
+.cases>:nth-child(3n+1){padding-left:max(24px,calc(50vw - 576px))}
+.cases>:nth-child(3n){padding-right:max(24px,calc(50vw - 576px))}
+.cases b{font-weight:900;font-size:clamp(54px,6.4vw,88px);line-height:1;letter-spacing:-.025em;margin-bottom:auto;padding-bottom:22px}
+.cases .mot{font-size:26px;letter-spacing:-.02em}
+.cases p{margin-top:6px;color:var(--gris)}
+.cases .forte{background:var(--noir);color:var(--blanc)}
+.cases .forte p{color:var(--gris-clair)}
+.cases.simples>*{min-height:0;padding-block:34px 38px}
+.cases.simples h3{margin-top:0}
+/* le produit ouvert */
+.dossier{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:44px 80px;align-items:center;padding:72px var(--bord)}
+.dossier h2+p{margin-top:20px;color:var(--gris)}
+.dossier ul{margin-top:26px}
+.dossier li{padding:15px 0;border-top:1px solid var(--trait)}
+.vues{display:flex;align-items:flex-start}
+.ah .vues img{width:240px;min-width:0;border:var(--trait-fort) solid var(--noir)}
+.ah .vues img+img{border-left:0}
+.preuve{padding:0 var(--bord) 72px}
+.titre+.preuve{border-top:0}
+.ah .preuve img{width:100%;border:var(--trait-fort) solid var(--noir)}
+.preuve figcaption{margin-top:14px;color:var(--gris);font-size:16px}
+/* offre */
+.offre{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.15fr) minmax(0,1.05fr);border-bottom:var(--trait-fort) solid var(--noir)}
+.offre .boite{padding:40px 32px}
+.ah .offre .boite img{max-height:430px}
+.commande{padding:52px 40px;border:solid var(--noir);border-width:0 var(--trait-fort)}
+.ah .commande h2{font-size:clamp(32px,3vw,42px)}
+.commande ul{margin-top:24px}
+.commande li{padding:12px 0;border-top:1px solid var(--trait);font-weight:600}
+.garantie{border-top:var(--trait-fort) solid var(--noir);padding-top:16px;margin-top:4px}
+.caisse{display:flex;flex-direction:column;justify-content:center;padding:52px max(24px,calc(50vw - 600px)) 44px 40px;background:var(--noir);color:var(--blanc)}
+.caisse s{font-size:24px;color:var(--gris-clair)}
+.montant{font-weight:900;font-size:clamp(44px,4.6vw,62px);line-height:1.05;letter-spacing:-.025em;white-space:nowrap}
+.echeance{margin-top:24px;font-weight:600}
+.compte{display:flex;margin:12px 0 22px;border:1.5px solid var(--blanc);font-variant-numeric:tabular-nums}
+.compte span{flex:1;padding:10px 4px;text-align:center;font-size:15px;line-height:1.3;color:var(--gris-clair)}
+.compte span+span{border-left:1.5px solid var(--blanc)}
+.compte b{display:block;font-weight:800;font-size:30px;line-height:1.1;color:var(--blanc)}
+.caisse .montant+.bouton{margin-top:24px}
+.note{font-size:15px;margin-top:12px;color:var(--gris-clair)}
+/* questions, bas de page */
+.questions{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:32px 80px;padding:72px var(--bord)}
+.questions details{border-top:var(--trait-fort) solid var(--noir)}
+.questions details:last-child{border-bottom:var(--trait-fort) solid var(--noir)}
+.questions summary{position:relative;cursor:pointer;list-style:none;font-weight:700;font-size:20px;line-height:1.3;padding:22px 44px 22px 0}
+.questions summary::-webkit-details-marker{display:none}
+.questions summary::after{content:"+";position:absolute;right:4px;top:13px;font-size:32px;font-weight:500}
+.questions details[open] summary::after{content:"\2212"}
+.questions details p{padding:0 44px 24px 0;color:var(--gris)}
+.appel{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:28px 48px;padding:72px var(--bord);background:var(--noir);color:var(--blanc)}
+.appel h2{max-width:14ch}
+.pied{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:24px var(--bord);font-size:15px}
+.barre{display:none}
+@media (max-width:760px){
+.ah{--bord:18px}
+.entete{position:relative}
+.ah .entete .bouton{padding:10px 15px}
+.titre{padding-block:56px 36px}
+.haut,.face,.cases,.dossier,.offre,.questions{grid-template-columns:minmax(0,1fr)}
+.haut .texte{padding:44px 18px 36px}
+.haut .achat .bouton{width:100%}
+.haut .boite{border-left:0;border-top:var(--trait-fort) solid var(--noir);padding:36px 18px}
+.ah .haut .boite img{width:74%}
+.face>div,.face>.avec{padding:32px 18px 36px}
+.cases>*,.cases>:nth-child(3n+1),.cases>:nth-child(3n){min-height:0;padding:24px 18px 28px}
+.ah .vues img{width:50%}
+.dossier{padding-block:56px}
+.ah .offre .boite img{width:62%}
+.commande{padding:40px 18px;border-width:var(--trait-fort) 0}
+.caisse{padding:40px 18px 44px}
+.questions{padding-block:56px}
+.appel{padding-block:56px}
+.appel .bouton{width:100%}
+.pied{padding-bottom:104px}
+.barre{position:fixed;inset:auto 0 0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--blanc);border-top:var(--trait-fort) solid var(--noir);padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));transform:translateY(115%);visibility:hidden;transition:transform .25s,visibility .25s}
+.barre.visible{transform:none;visibility:visible}
+.barre strong{display:block;font-weight:800;font-size:19px;line-height:1.2;white-space:nowrap}
+.barre s{margin-left:6px;font-weight:400;font-size:15px;color:var(--gris)}
+.barre small{display:block;font-size:15px;line-height:1.35;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ah .barre .bouton{min-height:48px;padding:10px 20px;font-size:17px}
+}
+@media (prefers-reduced-motion:reduce){.piste.pret{animation:none}.bande{overflow-x:auto}.barre{transition:none}}
+</style>
+<!-- Pixel Meta : Prodigito -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1356915392738345');fbq('track','PageView');fbq('track','ViewContent',{content_name:'Procédures Pro',content_ids:['prd_9c68krw4'],content_type:'product',value:7900,currency:'XOF'});
+</script></head><body>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1356915392738345&ev=PageView&noscript=1" alt=""></noscript>
+<div class="ah"><header class="entete"><a class="logo" href="#haut"><img src="logo-afrohub-carre.jpg" width="240" height="240" alt="">AfroHub</a><a class="bouton" href="https://e-mindset.mychariow.shop/prd_9c68krw4/checkout" data-achat>Obtenir<span class="long"> Procédures Pro</span></a></header>
+<main id="haut">
+<section class="haut"><div class="texte"><h1>Qui a validé cette dépense ?</h1><p>Avec Procédures Pro, chaque achat, chaque sortie de caisse et chaque avance laisse une preuve. Le manuel est rédigé, les formulaires sont prêts et l’outil Excel affiche en rouge ce qui ne respecte pas vos règles.</p><div class="achat"><a class="bouton" href="https://e-mindset.mychariow.shop/prd_9c68krw4/checkout" data-achat>Obtenir Procédures Pro</a><span class="prix"><span data-promo>7 900 F CFA <s>14 900 F CFA</s></span><span data-normal hidden>14 900 F CFA</span></span></div><p class="fin" data-promo>Fin de l’offre dans <b data-court>quelques jours</b></p></div><div class="boite"><img src="boite.webp" width="840" height="1034" alt="Boîte 3D : Procédures Pro, le pack de procédures pour PME, associations et ONG" fetchpriority="high"></div></section>
+<section class="bande captures section" tabindex="0" aria-label="Pages et feuilles du pack"><div class="piste"><figure><img src="capture-achats.webp" width="1800" height="750" alt="Feuille Achats de l’outil Excel" loading=lazy><figcaption>Deux petits achats qui dépassent ensemble le seuil</figcaption></figure><figure><img src="capture-caisse.webp" width="1800" height="750" alt="Feuille Caisse de l’outil Excel" loading=lazy><figcaption>Le plafond de caisse et les pièces manquantes</figcaption></figure><figure><img src="page-achats.webp" width="760" height="1075" alt="Page du manuel Word : procédure P01 Achats" loading=lazy><figcaption>La procédure Achats, dans l’exemple rempli</figcaption></figure><figure><img src="capture-vehicules.webp" width="1800" height="749" alt="Feuille Véhicules de l’outil Excel" loading=lazy><figcaption>La consommation comparée à la référence</figcaption></figure><figure><img src="formulaire-commande.webp" width="760" height="1075" alt="Formulaire F03 Bon de commande" loading=lazy><figcaption>Le bon de commande, prêt à imprimer</figcaption></figure><figure><img src="capture-budget.webp" width="1800" height="750" alt="Feuille Budget de l’outil Excel, exemple ONG" loading=lazy><figcaption>Le budget suivi par projet et par bailleur</figcaption></figure><figure><img src="capture-donateurs.webp" width="1800" height="750" alt="Feuille Donateurs de l’outil Excel" loading=lazy><figcaption>Le suivi des dons pour les ONG</figcaption></figure><figure><img src="formulaire-caisse.webp" width="760" height="1075" alt="Formulaire F09 Arrêté de caisse et billetage" loading=lazy><figcaption>Le comptage de la caisse, chaque soir</figcaption></figure></div></section>
+<section class="section"><div class="titre"><h2>Tout repose sur une seule personne</h2><p>Elle connaît les fournisseurs, garde la caisse et sait où sont les papiers. Le jour où elle s’absente, plus personne ne sait quoi faire.</p></div><div class="face"><div class="sans"><h3>Sans règles écrites</h3><ul><li>« C’était urgent, on régularise après »</li><li>Des paiements Mobile Money depuis un téléphone personnel</li><li>Une avance de mission jamais justifiée</li><li>Un auditeur ou un bailleur qui demande le manuel, et rien à montrer</li></ul></div><div class="avec"><h3>Avec Procédures Pro</h3><ul><li>Une étape, une personne, une pièce, un délai</li><li>Deux personnes pour chaque paiement mobile</li><li>Les avances en retard s’affichent en rouge</li><li>Un manuel à vos couleurs, approuvé et signé</li></ul></div></div></section>
+<section class="section"><div class="titre"><h2>Tout ce que vous recevez</h2></div><div class="cases"><div class="forte"><b>16</b><h3>procédures rédigées dans Word</h3><p>Achats, réception, règlements, caisse, banque, Mobile Money, stocks, biens, véhicules, personnel, paie, missions, ventes, subventions, clôture et données.</p></div><div><b>25</b><h3>formulaires à imprimer</h3><p>Bon de commande, arrêté de caisse, ordre de mission, demande de congé, registre des donateurs… Au format Word, à votre logo.</p></div><div><b>23</b><h3>feuilles Excel reliées</h3><p>Une version vierge et deux exemples remplis. L’outil contrôle vos saisies et les résume dans un tableau de bord.</p></div><div><b>2</b><h3>manuels déjà remplis</h3><p>Une PME de distribution à Cotonou et une ONG avec trois antennes. Les deux sont fictives, pour vous montrer le résultat attendu.</p></div><div><b>16</b><h3>chapitres pour l’appliquer</h3><p>Le guide pratique : seuils, rôles, objections de l’équipe et 10 cas chiffrés avec leur corrigé. Un mode d’emploi l’accompagne.</p></div><div><b class="mot">5 bonus</b><h3>Pour lancer le manuel</h3><p>Procès-verbal d’approbation, note de service, check-list d’audit, formation avec quiz corrigé et registre de 20 risques.</p></div></div></section>
+<section class="section"><div class="titre"><h2>68 000 F, puis 62 000 F. Chez le même fournisseur.</h2><p>Chaque achat paraît normal. Ensemble, ils font 130 000 F en huit jours et dépassent le seuil de 75 000 F. L’outil additionne les achats des 30 derniers jours et vous le signale.</p></div><figure class="preuve"><a href="capture-achats.webp" target="_blank"><img src="capture-achats.webp" width="1800" height="750" alt="Feuille Achats avec les anomalies expliquées ligne par ligne" loading=lazy></a><figcaption>La feuille Achats de l’exemple PME (entreprise fictive). C’est un point à vérifier, pas une accusation. Touchez l’image pour l’agrandir.</figcaption></figure></section>
+<section class="section"><div class="titre"><h2>Ce que l’outil surveille pour vous</h2></div><div class="cases simples"><div><h3>Achats et factures</h3><p>Offres manquantes, commande non signée, facture payée sans réception ou enregistrée deux fois.</p></div><div><h3>Caisse et banque</h3><p>Plafond dépassé, sortie sans pièce, écart de comptage, rapprochement qui ne tombe pas juste.</p></div><div><h3>Mobile Money</h3><p>Numéro personnel, plafond dépassé, même personne qui prépare et valide.</p></div><div><h3>Stocks et véhicules</h3><p>Écart d’inventaire, produit bientôt périmé, consommation de carburant anormale.</p></div><div><h3>Avances et missions</h3><p>Avance trop élevée, justificatif en retard, plusieurs avances ouvertes.</p></div><div><h3>Clients, projets et dons</h3><p>Crédit dépassé, relance à faire, budget consommé, don à inscrire au registre.</p></div></div></section>
+<section class="section"><div class="titre"><h2>Un tableau de bord à lire chaque semaine</h2><p>Une feuille réelle de l’exemple PME, telle quelle.</p></div><figure class="preuve"><img src="capture-tableau-de-bord.webp" width="1400" height="1520" alt="Tableau de bord : lignes à corriger, conformité, soldes et première anomalie de chaque registre" loading=lazy><figcaption>Vous voyez ce qui va, ce qui ne va pas, et la première ligne à traiter.</figcaption></figure></section>
+<section class="section"><div class="titre"><h2>Il est fait pour vous si</h2></div><div class="cases simples"><div><h3>Vous dirigez une PME</h3><p>Vous voulez déléguer et voyager sans perdre la vue sur l’argent.</p></div><div><h3>Vous êtes comptable, RAF ou auditeur</h3><p>Vous partez d’une base complète au lieu d’une page blanche.</p></div><div><h3>Vous gérez une ONG ou une association</h3><p>Vous suivez chaque projet, chaque bailleur et chaque don.</p></div></div></section>
+<section class="section"><div class="titre"><h2>Vous commencez aujourd’hui</h2></div><ol class="cases simples"><li><h3>1. Commandez</h3><p>Payez par Mobile Money ou carte, selon votre pays.</p></li><li><h3>2. Téléchargez le dossier</h3><p>Vous recevez les fichiers Word, Excel et PDF juste après le paiement.</p></li><li><h3>3. Remplacez les champs</h3><p>Nom, seuils, plafonds, fonctions. Le mode d’emploi vous guide.</p></li></ol></section>
+<section class="offre" id="offre" data-fin="2027-01-15T23:59:59+01:00"><div class="boite"><img src="boite.webp" width="840" height="1034" alt="Boîte 3D : Procédures Pro, le pack de procédures pour PME, associations et ONG" loading=lazy></div><div class="commande"><h2>Le pack complet, un seul paiement</h2><ul><li>Manuel Word de 16 procédures</li><li>Deux manuels remplis : PME et ONG</li><li>25 formulaires Word modifiables</li><li>Outil Excel de 23 feuilles, vierge et deux exemples</li><li>Guide pratique et mode d’emploi en PDF</li><li>5 bonus pour lancer le manuel</li></ul></div><div class="caisse"><s data-promo>14 900 F CFA</s><p class="montant"><span data-promo>7 900 F CFA</span><span data-normal hidden>14 900 F CFA</span></p><p class="echeance" data-promo>Jusqu’au <span data-date>15 janvier 2027</span></p><div class="compte" data-compte data-promo role="timer" aria-label="Temps restant"></div><a class="bouton blanc" href="https://e-mindset.mychariow.shop/prd_9c68krw4/checkout" data-achat>Obtenir Procédures Pro</a><p class="note">Mobile Money ou carte bancaire, selon votre pays. Paiement unique, sans abonnement.</p></div></section>
+<section class="section questions"><h2>Avant d’acheter</h2><div><details open><summary>Je n’y connais rien en procédures. Est-ce pour moi ?</summary><p>Oui. Le manuel est déjà rédigé, avec des champs à remplacer. Le guide explique comment fixer vos seuils et répartir les rôles, même à trois personnes.</p></details><details><summary>Combien de temps faut-il pour l’adapter ?</summary><p>Tout dépend de votre structure. Remplacer les champs va vite. Relire les règles avec votre équipe et les faire approuver demande plus de temps : le guide propose un calendrier de 45 jours.</p></details><details><summary>Est-ce conforme au SYSCOHADA et au SYCEBNL ?</summary><p>Le pack s’appuie sur ces deux référentiels et sur la conservation des pièces pendant 10 ans. Les règles fiscales et sociales changent selon le pays : faites relire votre version par un professionnel avant de l’approuver.</p></details><details><summary>Faut-il savoir utiliser Excel ?</summary><p>Non. Vous écrivez dans les cellules crème, le reste se calcule. Il n’y a aucune macro à activer. Deux exemples remplis montrent le résultat attendu.</p></details><details><summary>L’outil remplace-t-il mon logiciel comptable ?</summary><p>Non. Il suit les achats, la caisse, les stocks ou les avances et signale les règles non respectées. Votre comptabilité reste dans votre logiciel.</p></details><details><summary>Puis-je l’ouvrir sur mon téléphone ?</summary><p>Vous pouvez lire les fichiers sur téléphone. Pour les modifier, utilisez un ordinateur avec Word et Excel, version 2010 ou plus récente.</p></details><details><summary>Puis-je mettre mon logo et changer les textes ?</summary><p>Oui, tous les fichiers Word sont modifiables et sans logo AfroHub. Vous les adaptez à votre structure. La revente du pack n’est pas autorisée.</p></details></div></section>
+<section class="appel"><h2>Partez en congé sans craindre votre retour</h2><a class="bouton blanc" href="https://e-mindset.mychariow.shop/prd_9c68krw4/checkout" data-achat>Obtenir Procédures Pro</a></section>
+</main>
+<footer class="pied"><span class="logo"><img src="logo-afrohub-carre.jpg" width="240" height="240" alt="">AfroHub</span><p>© <span id="an">2026</span> AfroHub. Tous droits réservés.</p></footer>
+<div class="barre"><div><strong><span data-promo>7 900 F CFA<s>14 900 F CFA</s></span><span data-normal hidden>14 900 F CFA</span></strong><small data-promo>Fin dans <span data-court></span></small></div><a class="bouton" href="https://e-mindset.mychariow.shop/prd_9c68krw4/checkout" data-achat>Obtenir</a></div></div>
+<script>
+/* AfroHub : compte à rebours daté, défilement infini, barre d'offre sur mobile.
+   Une seule date à régler : l'attribut data-fin de la page. Le compte à rebours ne redémarre jamais. */
+(function(){
+function tous(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function compte(){
+  var src=document.querySelector('[data-fin]');if(!src)return;
+  var fin=Date.parse(src.getAttribute('data-fin')),en=document.documentElement.lang==='en',t;
+  var mots=en?['days','hours','min','sec']:['jours','heures','min','s'];
+  function p(n){return n<10?'0'+n:''+n}
+  if(fin)tous('[data-date]').forEach(function(e){e.textContent=new Date(fin).toLocaleDateString(en?'en-GB':'fr-FR',{day:'numeric',month:'long',year:'numeric',timeZone:'Africa/Porto-Novo'})});
+  function tic(){
+    var l=Math.floor((fin-Date.now())/1000),promo=l>0;
+    tous('[data-promo]').forEach(function(e){e.hidden=!promo});
+    tous('[data-normal]').forEach(function(e){e.hidden=promo});
+    if(!promo){clearInterval(t);return}
+    var v=[Math.floor(l/86400),Math.floor(l%86400/3600),Math.floor(l%3600/60),l%60];
+    tous('[data-court]').forEach(function(e){e.textContent=v[0]+(en?' d ':' j ')+p(v[1])+' h '+p(v[2])+' min '+p(v[3])+' s'});
+    tous('[data-compte]').forEach(function(e){e.innerHTML=v.map(function(n,i){return '<span><b>'+(i?p(n):n)+'</b>'+mots[i]+'</span>'}).join('')});
+  }
+  t=setInterval(tic,1000);tic();
+}
+function defile(){
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  function copie(p,items,fois){for(var i=1;i<fois;i++)items.forEach(function(e){var c=e.cloneNode(true);c.setAttribute('aria-hidden','true');[c].concat(Array.prototype.slice.call(c.querySelectorAll('img'))).forEach(function(m){if(m.alt)m.alt=''});p.appendChild(c)})}
+  tous('.piste').forEach(function(p){
+    if(p.classList.contains('pret')||!p.scrollWidth)return;
+    var large=p.scrollWidth,fois=2*Math.max(1,Math.ceil(window.innerWidth/large));
+    copie(p,Array.prototype.slice.call(p.children),fois);
+    p.style.setProperty('--duree',Math.round(large*fois/2/45)+'s');p.classList.add('pret');
+  });
+}
+function barre(){
+  var b=document.querySelector('.barre'),h=document.querySelector('.haut .bouton'),o=document.getElementById('offre');
+  if(!b||!h||!o||!('IntersectionObserver' in window))return;
+  var haut=true,offre=false;
+  new IntersectionObserver(function(e){haut=e[e.length-1].isIntersecting||e[e.length-1].boundingClientRect.top>0;maj()}).observe(h);
+  new IntersectionObserver(function(e){offre=e[e.length-1].isIntersecting;maj()}).observe(o);
+  function maj(){b.classList.toggle('visible',!haut&&!offre)}
+}
+function init(){compte();defile();barre()}
+window.AfroHub={init:init};
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();
+
+document.querySelectorAll('[data-achat]').forEach(function(a){a.addEventListener('click',function(){if(window.fbq)fbq('track','InitiateCheckout',{content_name:'Procédures Pro',content_ids:['prd_9c68krw4'],value:document.querySelector('[data-normal]').hidden?7900:14900,currency:'XOF'})})});
+document.getElementById('an').textContent=new Date().getFullYear();
+</script></body></html>
