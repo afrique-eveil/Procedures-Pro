@@ -154,6 +154,14 @@ html{scroll-behavior:smooth}@media(max-width:430px){.long{display:none}}body{mar
 .ah .barre .bouton{min-height:48px;padding:10px 20px;font-size:17px}
 }
 @media (prefers-reduced-motion:reduce){.piste.pret{animation:none}.bande{overflow-x:auto}.barre{transition:none}}
+
+/* page fixe sur les cotes : aucun element ne depasse, meme dans les navigateurs anciens */
+html,body{max-width:100%;overflow-x:hidden}
+@supports(overflow:clip){html,body{overflow-x:clip}}
+.ah>main,.ah section{max-width:100vw}
+.bande{contain:paint;touch-action:pan-y}
+@media(max-width:345px){.ah h1{font-size:40px}.barre s{display:none}.barre small{white-space:normal}}
+@media(min-width:761px) and (max-width:1023px){.offre{grid-template-columns:1fr 1fr}.commande{border-right:0}.caisse{grid-column:1/-1;border-top:var(--trait-fort) solid var(--noir);padding-inline:var(--bord)}}
 </style>
 <!-- Pixel Meta : Prodigito -->
 <script>
